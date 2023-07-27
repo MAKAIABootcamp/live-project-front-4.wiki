@@ -1,17 +1,23 @@
-# Problemas:
-1. Falta de plataforma de trazabilidad: La corporación MAKAIA carece de una plataforma adecuada que permita llevar un seguimiento claro y estructurado del proceso de los estudiantes.
+# Retos a afrontar:
 
-2. Desorientación de los estudiantes: La falta de una plataforma de trazabilidad deja a los estudiantes sin una guía clara sobre su progreso académico y el rumbo que deben seguir en su desarrollo educativo.
+1. Trazabilidad académica: Existe una oportunidad para implementar una plataforma que facilite el seguimiento estructurado del proceso de los estudiantes, optimizando su desarrollo educativo.
 
-3. Pérdida de notificaciones: La falta de una plataforma centralizada para las notificaciones provoca que los correos electrónicos con información relevante se extravíen o pasen desapercibidos, lo que genera frustración e incertidumbre entre los estudiantes.
+2. Orientación estudiantil: Se busca ofrecer una guía más clara para que los estudiantes puedan visualizar su progreso académico y tomar decisiones informadas en su desarrollo.
 
-4. Ineficiencia en la gestión de información: Al no contar con una plataforma, todo el proceso de seguimiento y gestión de datos se realiza manualmente, lo que dificulta el acceso, almacenamiento y actualización de la información para el equipo y los estudiantes.
+3. Comunicación efectiva: La centralización de notificaciones es esencial para evitar que información relevante se pierda, contribuyendo a una experiencia más satisfactoria.
 
-5. Obstáculo para el equipo de trabajo: La falta de una plataforma de trazabilidad no solo afecta a los estudiantes, sino que también representa una dificultad para el equipo de MAKAIA, que enfrenta problemas al tener que gestionar el proceso educativo de manera manual y descentralizada.
+4. Gestión de datos eficiente: Es necesario encontrar una forma más ágil de manejar la información, facilitando el acceso y actualización para estudiantes y equipo.
 
-# Product Market Fit (pendiente)
+5. Mejorar trabajo en equipo: Buscamos optimizar la gestión del proceso educativo para que el equipo pueda centrarse en brindar un mejor apoyo a los estudiantes.
 
-# Prototipos
+# Solución
+
+Con la innovadora plataforma LIVE, nuestros estudiantes reciben el apoyo que necesitan para trazar un camino claro hacia el éxito académico. Gracias a ella, las dudas desaparecen y el progreso se vuelve tangible con tan solo un clic. Nuestra guía estructurada y las notificaciones instantáneas eliminan la desorientación y la incertidumbre, mientras que la eficiencia en la gestión de información beneficia tanto a los estudiantes como al equipo de MAKAIA.
+
+¡El bootcamp y nuestra plataforma trabajan juntos para marcar una diferencia significativa en el aprendizaje! 
+
+# [Prototipos](https://app.visily.ai/projects/4b8ffa42-8139-4f8e-a82e-da851ad7bfd1/boards/504912)
+
 ## De alta fidelidad:
 Mockup actualizado e integrada con nuevas funciones, estilos y requisitos del cliente.
 
